@@ -1,0 +1,5 @@
+fixture,cell,x_m,y_m,force_error_kg,low_support_kg,high_support_kg
+lower,0,0.1,0.06,0.215,3.0,180.0
+lower,1,0.83,0.06,0.195,3.0,180.0
+handoff,0,0.33,0.8,0.223,3.0,200.0
+handoff,1,0.91,0.8,0.228,3.0,200.0

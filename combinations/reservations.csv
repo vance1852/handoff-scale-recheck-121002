@@ -1,0 +1,3 @@
+precedence,order,before_s,after_s,required_net_weight,max_unsettled_kg
+L01,urgent,1.25,4.95,118.6,0.9
+L02,regular,1.49,4.83,119.1,1.3
